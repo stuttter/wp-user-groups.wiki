@@ -1,0 +1,3 @@
+The default taxonomies are registered in [includes/taxonomies.php](https://github.com/stuttter/wp-user-groups/blob/master/includes/taxonomies.php).
+
+To override any of those taxonomies ...
