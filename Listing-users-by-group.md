@@ -1,12 +1,16 @@
-You want to list users of a specific group?
+# Listing Users by Group
 
-You can use the `wp_get_users_of_group()` function.
+Use `wp_get_users_of_group()` to retrieve users assigned to a term:
 
-Other useful functions included with the plugin :
+```php
+$users = wp_get_users_of_group(
+    array(
+        'taxonomy' => 'user-group',
+        'term'     => 'editorial',
+        'term_by'  => 'slug',
+    )
+);
+```
 
-`wp_get_terms_for_user()` = Get terms for a user and a taxonomy
-
-`wp_set_terms_for_user()` = Save taxonomy terms for a specific user
-
-`wp_get_user_groups()` = Get all user groups
-
+See the [Developer API](Developer-API) for arguments, return values, membership
+helpers, and complete examples.
